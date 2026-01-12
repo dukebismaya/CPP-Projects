@@ -1,0 +1,39 @@
+src/
+# Executables
+*.exe
+*.out
+*.app
+
+# DLL files
+*.dll
+
+# Object files
+*.o
+*.obj
+
+# Compiled Static libraries
+*.lib
+*.a
+
+# VS Code
+.vscode/
+
+# Build directories
+build/
+bin/
+obj/
+
+# Debug files
+*.pdb
+*.ilk
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
